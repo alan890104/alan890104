@@ -2,11 +2,11 @@
  "forms": {
   "sumi": {
    "stars": 30,
-   "downloads": 997
+   "downloads": 999
   },
   "asr": {
    "stars": 31,
-   "downloads": 37935
+   "downloads": 38023
   },
   "paste": {
    "stars": 64
@@ -2353,5 +2353,5 @@
    }
   ]
  ],
- "drawn": "2026-11-28"
+ "drawn": "2026-11-29"
 }
