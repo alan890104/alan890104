@@ -2,11 +2,11 @@
  "forms": {
   "sumi": {
    "stars": 30,
-   "downloads": 999
+   "downloads": 1000
   },
   "asr": {
    "stars": 31,
-   "downloads": 38023
+   "downloads": 38093
   },
   "paste": {
    "stars": 64
@@ -18,52 +18,8 @@
    "stars": 1
   }
  },
- "total": 11231,
+ "total": 11256,
  "calendar": [
-  [
-   {
-    "date": "2025-11-23",
-    "weekday": 0,
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-11-24",
-    "weekday": 1,
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-11-25",
-    "weekday": 2,
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-11-26",
-    "weekday": 3,
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-11-27",
-    "weekday": 4,
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-11-28",
-    "weekday": 5,
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-11-29",
-    "weekday": 6,
-    "count": 0,
-    "level": 0
-   }
-  ],
   [
    {
     "date": "2025-11-30",
@@ -2351,7 +2307,21 @@
     "count": 10,
     "level": 1
    }
+  ],
+  [
+   {
+    "date": "2026-11-29",
+    "weekday": 0,
+    "count": 0,
+    "level": 0
+   },
+   {
+    "date": "2026-11-30",
+    "weekday": 1,
+    "count": 25,
+    "level": 1
+   }
   ]
  ],
- "drawn": "2026-11-29"
+ "drawn": "2026-11-30"
 }
