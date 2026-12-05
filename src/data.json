@@ -6,7 +6,7 @@
   },
   "asr": {
    "stars": 31,
-   "downloads": 38265
+   "downloads": 38494
   },
   "paste": {
    "stars": 64
@@ -2338,8 +2338,20 @@
     "weekday": 4,
     "count": 6,
     "level": 1
+   },
+   {
+    "date": "2026-12-04",
+    "weekday": 5,
+    "count": 0,
+    "level": 0
+   },
+   {
+    "date": "2026-12-05",
+    "weekday": 6,
+    "count": 0,
+    "level": 0
    }
   ]
  ],
- "drawn": "2026-12-04"
+ "drawn": "2026-12-05"
 }
