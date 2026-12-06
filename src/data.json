@@ -2,11 +2,11 @@
  "forms": {
   "sumi": {
    "stars": 30,
-   "downloads": 1008
+   "downloads": 1027
   },
   "asr": {
    "stars": 31,
-   "downloads": 38494
+   "downloads": 38653
   },
   "paste": {
    "stars": 64
@@ -18,52 +18,8 @@
    "stars": 1
   }
  },
- "total": 11757,
+ "total": 11772,
  "calendar": [
-  [
-   {
-    "date": "2025-11-30",
-    "weekday": 0,
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-12-01",
-    "weekday": 1,
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-12-02",
-    "weekday": 2,
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-12-03",
-    "weekday": 3,
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-12-04",
-    "weekday": 4,
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-12-05",
-    "weekday": 5,
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-12-06",
-    "weekday": 6,
-    "count": 0,
-    "level": 0
-   }
-  ],
   [
    {
     "date": "2025-12-07",
@@ -2348,10 +2304,18 @@
    {
     "date": "2026-12-05",
     "weekday": 6,
-    "count": 0,
-    "level": 0
+    "count": 8,
+    "level": 1
+   }
+  ],
+  [
+   {
+    "date": "2026-12-06",
+    "weekday": 0,
+    "count": 7,
+    "level": 1
    }
   ]
  ],
- "drawn": "2026-12-05"
+ "drawn": "2026-12-06"
 }
