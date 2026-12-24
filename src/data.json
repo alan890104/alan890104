@@ -2,11 +2,11 @@
  "forms": {
   "sumi": {
    "stars": 31,
-   "downloads": 1122
+   "downloads": 1127
   },
   "asr": {
    "stars": 31,
-   "downloads": 41688
+   "downloads": 42145
   },
   "paste": {
    "stars": 66
@@ -18,7 +18,7 @@
    "stars": 1
   }
  },
- "total": 14241,
+ "total": 14958,
  "calendar": [
   [
    {
@@ -809,7 +809,7 @@
     "date": "2026-04-25",
     "weekday": 6,
     "count": 144,
-    "level": 2
+    "level": 1
    }
   ],
   [
@@ -1853,19 +1853,19 @@
     "date": "2026-10-08",
     "weekday": 4,
     "count": 162,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-10-09",
     "weekday": 5,
     "count": 176,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-10-10",
     "weekday": 6,
     "count": 468,
-    "level": 4
+    "level": 3
    }
   ],
   [
@@ -1885,7 +1885,7 @@
     "date": "2026-10-13",
     "weekday": 2,
     "count": 288,
-    "level": 3
+    "level": 2
    },
    {
     "date": "2026-10-14",
@@ -1929,7 +1929,7 @@
     "date": "2026-10-20",
     "weekday": 2,
     "count": 512,
-    "level": 4
+    "level": 3
    },
    {
     "date": "2026-10-21",
@@ -1947,7 +1947,7 @@
     "date": "2026-10-23",
     "weekday": 5,
     "count": 135,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-10-24",
@@ -1967,13 +1967,13 @@
     "date": "2026-10-26",
     "weekday": 1,
     "count": 288,
-    "level": 3
+    "level": 2
    },
    {
     "date": "2026-10-27",
     "weekday": 2,
     "count": 175,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-10-28",
@@ -2073,7 +2073,7 @@
     "date": "2026-11-12",
     "weekday": 4,
     "count": 151,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-11-13",
@@ -2105,13 +2105,13 @@
     "date": "2026-11-17",
     "weekday": 2,
     "count": 132,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-11-18",
     "weekday": 3,
     "count": 176,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-11-19",
@@ -2143,19 +2143,19 @@
     "date": "2026-11-23",
     "weekday": 1,
     "count": 143,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-11-24",
     "weekday": 2,
     "count": 299,
-    "level": 3
+    "level": 2
    },
    {
     "date": "2026-11-25",
     "weekday": 3,
     "count": 143,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-11-26",
@@ -2187,13 +2187,13 @@
     "date": "2026-11-30",
     "weekday": 1,
     "count": 267,
-    "level": 3
+    "level": 2
    },
    {
     "date": "2026-12-01",
     "weekday": 2,
     "count": 157,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-12-02",
@@ -2237,7 +2237,7 @@
     "date": "2026-12-08",
     "weekday": 2,
     "count": 174,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-12-09",
@@ -2293,7 +2293,7 @@
     "date": "2026-12-17",
     "weekday": 4,
     "count": 132,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-12-18",
@@ -2319,21 +2319,27 @@
     "date": "2026-12-21",
     "weekday": 1,
     "count": 163,
-    "level": 2
+    "level": 1
    },
    {
     "date": "2026-12-22",
     "weekday": 2,
     "count": 316,
-    "level": 3
+    "level": 2
    },
    {
     "date": "2026-12-23",
     "weekday": 3,
-    "count": 520,
+    "count": 526,
+    "level": 3
+   },
+   {
+    "date": "2026-12-24",
+    "weekday": 4,
+    "count": 711,
     "level": 4
    }
   ]
  ],
- "drawn": "2026-12-24"
+ "drawn": "2026-12-25"
 }
