@@ -6,7 +6,7 @@
   },
   "asr": {
    "stars": 31,
-   "downloads": 43180
+   "downloads": 43507
   },
   "paste": {
    "stars": 66
@@ -18,52 +18,8 @@
    "stars": 1
   }
  },
- "total": 15671,
+ "total": 15750,
  "calendar": [
-  [
-   {
-    "date": "2025-12-21",
-    "weekday": 0,
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-12-22",
-    "weekday": 1,
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-12-23",
-    "weekday": 2,
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-12-24",
-    "weekday": 3,
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-12-25",
-    "weekday": 4,
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-12-26",
-    "weekday": 5,
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-12-27",
-    "weekday": 6,
-    "count": 0,
-    "level": 0
-   }
-  ],
   [
    {
     "date": "2025-12-28",
@@ -2351,7 +2307,15 @@
     "count": 287,
     "level": 2
    }
+  ],
+  [
+   {
+    "date": "2026-12-27",
+    "weekday": 0,
+    "count": 79,
+    "level": 1
+   }
   ]
  ],
- "drawn": "2026-12-27"
+ "drawn": "2026-12-28"
 }
