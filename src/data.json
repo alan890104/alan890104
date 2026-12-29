@@ -2,11 +2,11 @@
  "forms": {
   "sumi": {
    "stars": 31,
-   "downloads": 1130
+   "downloads": 1134
   },
   "asr": {
    "stars": 31,
-   "downloads": 43507
+   "downloads": 43827
   },
   "paste": {
    "stars": 66
@@ -18,7 +18,7 @@
    "stars": 1
   }
  },
- "total": 15750,
+ "total": 16337,
  "calendar": [
   [
    {
@@ -2314,8 +2314,20 @@
     "weekday": 0,
     "count": 79,
     "level": 1
+   },
+   {
+    "date": "2026-12-28",
+    "weekday": 1,
+    "count": 295,
+    "level": 2
+   },
+   {
+    "date": "2026-12-29",
+    "weekday": 2,
+    "count": 292,
+    "level": 2
    }
   ]
  ],
- "drawn": "2026-12-28"
+ "drawn": "2026-12-29"
 }
